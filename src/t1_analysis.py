@@ -282,7 +282,7 @@ def analyze_t1_folder(folder_path: str, save_dir: str = None):
             y_fit = recovery_model(t_plot, *popt)
             ax_an.plot(t_plot, y_fit, 'g--', linewidth=2, label='Fit: $|A(1-Be^{-t/T_1})+C|$')
             
-            stats_text = f"$T_1 = {T1_fit:.4f} \pm {T1_err:.4f}$"
+            stats_text = f"$T_1 = {T1_fit:.4f} pm {T1_err:.4f}$"
             ax_an.text(0.5, 0.2, stats_text, transform=ax_an.transAxes, 
                        fontsize=12, bbox=dict(facecolor='white', alpha=0.8))
             
